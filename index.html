@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+    <style>
+        .card{
+            text-align: center;
+            margin: auto;
+            padding: 10px;
+            background-color: rgb(22, 168, 212);
+            width: 500px;
+            color: white;
+            border-radius:20px ;
+            box-shadow: 10px 10px 10px rgb(74, 4, 4);
+
+        }
+        #ctn{
+            background-color: orangered;
+            color: black;
+            border-radius: 12px;
+            font-size: 20px;
+        }
+        #data img{
+            border-radius: 12px;
+
+        }
+
+    </style>
+</head>
+<body>
+
+   <div class="card">
+    <button id="ctn" onclick="showProduct()"> submit</button>
+    <p id="data"></p>
+    <p id="demo"></p>
+  <div id="load"></div>
+   </div>
+   <script>
+
+    let product ={
+        name :"i phone",
+        price:100000,
+        image : "image.png",
+    };
+    function  showProduct(){
+        document.getElementById("data").innerHTML= "<img src=' " + product.image + "'width='200'>";
+        document.getElementById("demo").innerHTML= " Name:" + product.name;
+        document.getElementById("load").innerHTML= " Price: " + product.price;
+    }
+   </script>
+   
+    
+</body>
+</html>
